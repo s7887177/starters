@@ -16,8 +16,9 @@ Then rename `cli-starter` in `package.json` to your CLI's name. The `bin` entry 
 
 ## Scripts
 
-- `npm run dev` — watch mode: rebuild and rerun on save
+- `npm run dev` — watch mode: rebuild on save
 - `npm run build` — bundle to `dist/`
+- `npm start` — run the built CLI (e.g. `npm start -- hello eason --shout`)
 - `npm test` — run vitest
 - `npm run typecheck` — `tsc --noEmit`
 

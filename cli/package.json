@@ -6,7 +6,8 @@
   "license": "MIT",
   "scripts": {
     "build": "tsdown",
-    "dev": "tsdown --watch --on-success \"node .\"",
+    "dev": "tsdown --watch",
+    "start": "node .",
     "test": "vitest",
     "typecheck": "tsc --noEmit"
   },
