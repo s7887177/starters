@@ -15,3 +15,7 @@ cli
 cli.help()
 cli.version(pkg.version)
 cli.parse()
+
+if (!cli.matchedCommand && !cli.options.help && !cli.options.version) {
+  cli.outputHelp()
+}
