@@ -1,0 +1,24 @@
+{
+  "name": "cli-starter",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch --on-success \"node .\"",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsdown": "^0.21.7",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
+  },
+  "main": "dist/index.mjs",
+  "bin": "dist/index.mjs",
+  "dependencies": {
+    "cac": "^7.0.0"
+  }
+}
